@@ -1,5 +1,7 @@
 local ArenaFrames = LibStub("AceAddon-3.0"):NewAddon("ArenaFrames", "AceEvent-3.0")
 
+print("file loaded")
+
 function ArenaFrames:OnInitialize()
     print("OnInitialize called!")
 end
